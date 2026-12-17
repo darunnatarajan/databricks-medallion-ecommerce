@@ -66,7 +66,7 @@ flowchart LR
 ## Repository structure
 
 ```
-ecommerce-medallion-databricks/
+databricks-medallion-ecommerce/
 ├── notebooks/
 │   ├── 01_ddl_bronze.sql                  # Create catalog, bronze schema + 6 tables
 │   ├── 02_ddl_silver.sql                  # Create silver schema + 6 tables
@@ -103,8 +103,8 @@ In your workspace: **Workspace → Repos → Add Repo** and paste this repositor
 Or clone locally:
 
 ```bash
-git clone https://github.com/<your-username>/ecommerce-medallion-databricks.git
-cd ecommerce-medallion-databricks
+git clone https://github.com/darunnatarajan/databricks-medallion-ecommerce.git
+cd databricks-medallion-ecommerce
 ```
 
 **2. Create the source Volume**
